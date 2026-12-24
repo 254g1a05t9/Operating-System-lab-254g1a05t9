@@ -1,0 +1,4 @@
+Hello World
+UNIX commands in C
+This is a sample file
+Learning UNIX is fun
