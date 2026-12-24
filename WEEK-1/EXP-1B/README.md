@@ -62,7 +62,7 @@ gcc cp.c -o cp
 
 ### Output
 
-![cp](ss/cp.png)
+![cp](ss/cp.jpeg)
 
 ## 2. LS COMMAND
 
